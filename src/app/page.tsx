@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ClipboardType, ScanLine, BookUser, BrainCircuit, Home, AreaChart, LogIn, Users } from 'lucide-react';
+import { ClipboardType, ScanLine, BookUser, BrainCircuit, Home, AreaChart, LogIn, HeartPulse } from 'lucide-react';
 import { Logo } from '@/components/logo';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
@@ -38,7 +38,6 @@ const navLinks = [
     { href: '/scan', label: 'Scan', icon: ScanLine },
     { href: '/diet-plan', label: 'Diet Plan', icon: BookUser },
     { href: '/dashboard', label: 'Dashboard', icon: AreaChart },
-    { href: '#about', label: 'About', icon: Users },
 ]
 
 export default function LandingPage() {
@@ -134,11 +133,12 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="about" className="container space-y-6 bg-secondary/50 py-12">
+         <section id="quote" className="container space-y-6 bg-secondary/50 py-12">
           <div className="mx-auto flex max-w-[58rem] flex-col items-center space-y-4 text-center">
-            <h2 className="font-headline text-3xl font-bold leading-[1.1] sm:text-3xl md:text-5xl">About Us</h2>
+            <HeartPulse className="size-12 text-primary" />
+            <h2 className="font-headline text-2xl font-bold leading-[1.1] sm:text-2xl md:text-4xl">"The greatest wealth is health."</h2>
             <p className="max-w-[85%] leading-normal text-muted-foreground sm:text-lg sm:leading-7">
-              We are a team passionate about making nutrition simple and accessible for everyone. Our mission is to empower you with AI-driven tools to take control of your health.
+              - Virgil
             </p>
           </div>
         </section>
