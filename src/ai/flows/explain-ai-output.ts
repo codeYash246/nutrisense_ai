@@ -51,7 +51,7 @@ const prompt = ai.definePrompt({
 const explainAIOutputFlow = ai.defineFlow(
   {
     name: 'explainAIOutputFlow',
-    inputSchema: ExplainAIOutputSchema,
+    inputSchema: ExplainAIOutputInputSchema,
     outputSchema: ExplainAIOutputOutputSchema,
   },
   async input => {
