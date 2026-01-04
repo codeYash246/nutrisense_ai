@@ -45,7 +45,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
         </SidebarContent>
       </Sidebar>
       <SidebarInset>
-        <div className="flex flex-col">
+        <div className="flex h-full flex-col">
           <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-background px-4 sm:h-16 sm:px-6">
             <SidebarTrigger className="sm:hidden" />
             <div className="flex-1">
@@ -61,7 +61,11 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
                 </Button>
             )}
           </header>
-          <main className="flex-1 overflow-auto">{children}</main>
+          <main className="flex-1 overflow-auto">
+            <div className="mx-auto max-w-7xl">
+              {children}
+            </div>
+          </main>
         </div>
       </SidebarInset>
     </SidebarProvider>
