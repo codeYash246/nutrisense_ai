@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ClipboardType, ScanLine, BookUser, BrainCircuit, Home, AreaChart, LogIn } from 'lucide-react';
+import { ClipboardType, ScanLine, BookUser, BrainCircuit, Home, AreaChart, LogIn, Users } from 'lucide-react';
 import { Logo } from '@/components/logo';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
@@ -38,6 +38,7 @@ const navLinks = [
     { href: '/scan', label: 'Scan', icon: ScanLine },
     { href: '/diet-plan', label: 'Diet Plan', icon: BookUser },
     { href: '/dashboard', label: 'Dashboard', icon: AreaChart },
+    { href: '#about', label: 'About', icon: Users },
 ]
 
 export default function LandingPage() {
@@ -62,8 +63,8 @@ export default function LandingPage() {
       </header>
       <main className="flex-1">
         <section className="container grid items-center gap-6 pb-8 pt-6 md:py-10">
-          <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2">
-            <div className="flex flex-col items-start gap-6">
+          <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+            <div className="flex flex-col items-center gap-6 text-center md:items-start md:text-left">
               <h1 className="font-headline text-3xl font-bold leading-tight tracking-tighter md:text-5xl lg:text-6xl">
                 Scan. Analyze. Personalize.
                 <br className="hidden sm:inline" />
@@ -130,6 +131,15 @@ export default function LandingPage() {
                 <p className="mt-2 rounded-md bg-secondary p-4">"This food scores 85/100 due to high levels of saturated fat and sodium, which are linked to cardiovascular issues."</p>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section id="about" className="container space-y-6 bg-secondary/50 py-12">
+          <div className="mx-auto flex max-w-[58rem] flex-col items-center space-y-4 text-center">
+            <h2 className="font-headline text-3xl font-bold leading-[1.1] sm:text-3xl md:text-5xl">About Us</h2>
+            <p className="max-w-[85%] leading-normal text-muted-foreground sm:text-lg sm:leading-7">
+              We are a team passionate about making nutrition simple and accessible for everyone. Our mission is to empower you with AI-driven tools to take control of your health.
+            </p>
           </div>
         </section>
       </main>

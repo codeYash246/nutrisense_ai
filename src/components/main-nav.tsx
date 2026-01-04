@@ -13,6 +13,7 @@ import {
   ScanLine,
   BookUser,
   Home,
+  Users,
 } from 'lucide-react';
 
 const links = [
@@ -21,6 +22,7 @@ const links = [
   { href: '/analyze', label: 'Analyze Ingredients', icon: ClipboardType },
   { href: '/scan', label: 'Scan Food', icon: ScanLine },
   { href: '/diet-plan', label: 'Diet Plan', icon: BookUser },
+  { href: '#about', label: 'About', icon: Users },
 ];
 
 export function MainNav() {
