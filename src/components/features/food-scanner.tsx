@@ -14,7 +14,7 @@ import {
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Progress } from '@/components/ui/progress';
-import { Loader2, AlertCircle, Upload } from 'lucide-react';
+import { Loader2, AlertCircle, Camera } from 'lucide-react';
 import type { ScanFoodImageForIngredientsOutput } from '@/ai/flows/scan-food-image-for-ingredients';
 
 export function FoodScanner() {
@@ -78,7 +78,7 @@ export function FoodScanner() {
           {loading ? (
             <Loader2 className="mr-2 h-4 w-4 animate-spin" />
           ) : (
-            <Upload className="mr-2 h-4 w-4" />
+            <Camera className="mr-2 h-4 w-4" />
           )}
           {loading ? 'Analyzing...' : 'Upload Image'}
         </Button>
