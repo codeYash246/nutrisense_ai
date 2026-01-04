@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ClipboardType, ScanLine, BookUser, BrainCircuit, Home, AreaChart, LogIn, HeartPulse } from 'lucide-react';
+import { ClipboardType, ScanLine, BookUser, BrainCircuit, Home, AreaChart, LogIn, HeartPulse, Info } from 'lucide-react';
 import { Logo } from '@/components/logo';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
@@ -38,6 +38,7 @@ const navLinks = [
     { href: '/scan', label: 'Scan', icon: ScanLine },
     { href: '/diet-plan', label: 'Diet Plan', icon: BookUser },
     { href: '/dashboard', label: 'Dashboard', icon: AreaChart },
+    { href: '/about', label: 'About', icon: Info },
 ]
 
 export default function LandingPage() {
