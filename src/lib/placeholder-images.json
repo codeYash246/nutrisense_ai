@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A vibrant flat lay of healthy foods like fruits, vegetables, and nuts.",
+      "imageUrl": "https://images.unsplash.com/photo-1620706857370-e1b9770e8bb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVhbHRoeSUyMGZvb2R8ZW58MHx8fHwxNzY3NDIxNjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "analyze-feature",
+      "description": "A close-up of a nutrition label.",
+      "imageUrl": "https://images.unsplash.com/photo-1763757933131-93f78c24f012?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxudXRyaXRpb24lMjBsYWJlbHxlbnwwfHx8fDE3Njc1MTE3MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nutrition label"
+    },
+    {
+      "id": "scan-feature",
+      "description": "A person holding a phone to scan a barcode on a food package.",
+      "imageUrl": "https://images.unsplash.com/photo-1723060611549-7780738f2cb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwaG9uZSUyMHNjYW5uaW5nJTIwZm9vZHxlbnwwfHx8fDE3Njc1MTE3MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone scanning food"
+    },
+    {
+      "id": "diet-feature",
+      "description": "A neatly organized weekly meal planner with healthy food.",
+      "imageUrl": "https://images.unsplash.com/photo-1569420077790-afb136b3bb8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWFsJTIwcGxhbnxlbnwwfHx8fDE3Njc1MTE3MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meal plan"
+    },
+    {
+      "id": "dashboard-analyze",
+      "description": "A magnifying glass over a bowl of salad.",
+      "imageUrl": "https://images.unsplash.com/photo-1603823998094-ebcdbb5d9f18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb29kJTIwYW5hbHlzaXN8ZW58MHx8fHwxNzY3NTExNzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food analysis"
+    },
+    {
+      "id": "dashboard-scan",
+      "description": "A smartphone camera pointed at a plate of food.",
+      "imageUrl": "https://images.unsplash.com/photo-1609819390597-783ccdfc2529?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmb29kJTIwc2Nhbm5pbmd8ZW58MHx8fHwxNzY3NDYyMjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food scanning"
+    },
+    {
+      "id": "dashboard-diet",
+      "description": "A clipboard with a diet plan and a measuring tape.",
+      "imageUrl": "https://images.unsplash.com/photo-1640516050694-590a128e69f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaWV0JTIwcGxhbnxlbnwwfHx8fDE3Njc1MTE3MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diet plan"
+    }
+  ]
 }
