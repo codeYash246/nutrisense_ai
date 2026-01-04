@@ -12,9 +12,11 @@ import {
   ClipboardType,
   ScanLine,
   BookUser,
+  Home,
 } from 'lucide-react';
 
 const links = [
+  { href: '/', label: 'Home', icon: Home },
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/analyze', label: 'Analyze Ingredients', icon: ClipboardType },
   { href: '/scan', label: 'Scan Food', icon: ScanLine },

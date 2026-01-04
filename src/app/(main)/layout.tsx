@@ -1,3 +1,5 @@
+'use client';
+
 import { MainNav } from '@/components/main-nav';
 import { UserNav } from '@/components/user-nav';
 import { Logo } from '@/components/logo';
@@ -10,8 +12,22 @@ import {
   SidebarInset,
 } from '@/components/ui/sidebar';
 import { ScrollArea } from '@/components/ui/scroll-area';
+import { Button } from '@/components/ui/button';
+import { LogIn } from 'lucide-react';
+import Link from 'next/link';
+
+// A simple hook to check if the user is "logged in"
+// In a real app, this would be replaced with actual authentication state
+const useUser = () => {
+    // For this demo, we'll assume the user is not logged in.
+    // To test the logged-in state, you can change this to `true`.
+    return { user: null };
+};
+
 
 export default function MainLayout({ children }: { children: React.ReactNode }) {
+  const { user } = useUser();
+
   return (
     <SidebarProvider>
       <Sidebar>
@@ -35,7 +51,15 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
             <div className="flex-1">
               {/* Can add breadcrumbs or page title here */}
             </div>
-            <UserNav />
+            {user ? (
+              <UserNav />
+            ) : (
+                <Button asChild>
+                    <Link href="/login">
+                        <LogIn className="mr-2" /> Login
+                    </Link>
+                </Button>
+            )}
           </header>
           <main className="flex-1 overflow-auto">{children}</main>
         </div>

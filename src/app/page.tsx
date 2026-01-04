@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ClipboardType, ScanLine, BookUser, BrainCircuit } from 'lucide-react';
+import { ClipboardType, ScanLine, BookUser, BrainCircuit, Home, AreaChart, LogIn } from 'lucide-react';
 import { Logo } from '@/components/logo';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
@@ -32,18 +32,30 @@ const features = [
   },
 ];
 
+const navLinks = [
+    { href: '/', label: 'Home', icon: Home },
+    { href: '/analyze', label: 'Analyze', icon: ClipboardType },
+    { href: '/scan', label: 'Scan', icon: ScanLine },
+    { href: '/diet-plan', label: 'Diet Plan', icon: BookUser },
+    { href: '/dashboard', label: 'Dashboard', icon: AreaChart },
+]
+
 export default function LandingPage() {
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="container z-40 bg-background">
+      <header className="container z-40 bg-background/80 backdrop-blur-sm sticky top-0">
         <div className="flex h-20 items-center justify-between py-6">
           <Logo />
+           <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
+             {navLinks.map(link => (
+                 <Link key={link.href} href={link.href} className="text-muted-foreground transition-colors hover:text-foreground">
+                    {link.label}
+                 </Link>
+             ))}
+          </nav>
           <nav className="flex items-center gap-4">
-            <Button variant="ghost" asChild>
-              <Link href="/login">Login</Link>
-            </Button>
             <Button asChild>
-              <Link href="/signup">Get Started</Link>
+              <Link href="/login"><LogIn className="mr-2"/>Login</Link>
             </Button>
           </nav>
         </div>
@@ -62,7 +74,7 @@ export default function LandingPage() {
               </p>
               <div className="flex gap-4">
                 <Button size="lg" asChild>
-                  <Link href="/signup">Start Your Journey</Link>
+                  <Link href="/dashboard">Get Started</Link>
                 </Button>
               </div>
             </div>
